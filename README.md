@@ -9,7 +9,7 @@
 
 <div align="center">
 
-![Antaricksh Dev — AI & ML Engineer in the Making | Builder | Creator](header.png)
+![Antaricksh Dev — AI & ML Engineer in the Making | Builder | Creator](header-v2.png)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=B.Tech+CSE+(AI+%26+ML)+Student;Building+AI+agents%2C+apps+%26+Android+mods;Networks+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+FastAPI;Always+learning%2C+always+shipping+%F0%9F%9A%80)](https://git.io/typing-svg)
 
