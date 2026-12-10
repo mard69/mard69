@@ -32,7 +32,6 @@ I build things across the stack — **AI agents, web apps, Android mods, network
 
 - 🎓 **B.Tech CSE (AI & ML)** — Bengaluru, India · Semester 3
 - 💻 Currently building: **AI agents & multi-agent workflows, SafeNotes, in_mo** and my **Visualisation Platform**
-- 🛡️ Interested in **Cyber Security** — applied for the Indian Army Cyber Security Expert Internship via AICTE
 - 🌐 Into **Computer Networks, Data Communication** and hands-on Packet Tracer labs
 - 🎮 Also a creator — **Roblox GTA San Andreas map, Minecraft** and game worlds
 - ✨ Design lover — bold, colourful, clean UI. No generic AI-template look.
