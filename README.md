@@ -11,7 +11,7 @@
 
 ![Antaricksh Dev — AI & ML Engineer in the Making | Builder | Creator](header.png)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=B.Tech+CSE+(AI+%26+ML)+%40+Presidency+University;Building+AI+agents%2C+apps+%26+Android+mods;Networks+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+FastAPI;Always+learning%2C+always+shipping+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=B.Tech+CSE+(AI+%26+ML)+Student;Building+AI+agents%2C+apps+%26+Android+mods;Networks+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+FastAPI;Always+learning%2C+always+shipping+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mard69&label=Profile%20views&color=7c3aed&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/mard69?label=Followers&style=flat-square&color=ec4899)
@@ -26,11 +26,11 @@
 
 ## 👋 About Me
 
-> Hi, I'm **Antaricksh Dev** — a 2nd-year **B.Tech CSE (AI & ML)** student at **Presidency University, Bengaluru**, who loves turning ideas into working software.
+> Hi, I'm **Antaricksh Dev** — a 2nd-year **B.Tech CSE (AI & ML)** student based in **Bengaluru**, who loves turning ideas into working software.
 
 I build things across the stack — **AI agents, web apps, Android mods, networks and games**. I like figuring out how things actually work under the hood, then rebuilding them better, cleaner and more beautifully.
 
-- 🎓 **B.Tech CSE (AI & ML)** — Presidency University, Bengaluru · Semester 3
+- 🎓 **B.Tech CSE (AI & ML)** — Bengaluru, India · Semester 3
 - 💻 Currently building: **AI agents & multi-agent workflows, SafeNotes, in_mo** and my **Visualisation Platform**
 - 🛡️ Interested in **Cyber Security** — applied for the Indian Army Cyber Security Expert Internship via AICTE
 - 🌐 Into **Computer Networks, Data Communication** and hands-on Packet Tracer labs
