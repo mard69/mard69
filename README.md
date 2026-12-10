@@ -9,7 +9,7 @@
 
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,30&height=220&section=header&text=Antaricksh%20Dev&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20in%20the%20Making%20%7C%20Builder%20%7C%20Creator&descAlignY=55&descSize=18)
+![Antaricksh Dev — AI & ML Engineer in the Making | Builder | Creator](header.png)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=600&lines=B.Tech+CSE+(AI+%26+ML)+%40+Presidency+University;Building+AI+agents%2C+apps+%26+Android+mods;Networks+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+FastAPI;Always+learning%2C+always+shipping+%F0%9F%9A%80)](https://git.io/typing-svg)
 
@@ -129,8 +129,6 @@ I build things across the stack — **AI agents, web apps, Android mods, network
 ---
 
 <div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24,30&height=120&section=footer)
 
 *Built with 💜 by Antaricksh Dev · Bengaluru, India*
 
