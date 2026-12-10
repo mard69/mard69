@@ -93,8 +93,8 @@ I build things across the stack — **AI agents, web apps, Android mods, network
 
 <div align="center">
 
-![Antaricksh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mard69&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ec4899&icon_color=7c3aed&text_color=ffffff)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mard69&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ec4899&text_color=ffffff)
+![Antaricksh's GitHub Stats](stats.png)
+![Top Languages](langs.png)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mard69&theme=radical&hide_border=true&background=0d1117&ring=ec4899&fire=f59e0b&currStreakLabel=7c3aed)
 
