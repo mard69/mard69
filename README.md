@@ -16,7 +16,6 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=mard69&label=Profile%20views&color=7c3aed&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/mard69?label=Followers&style=flat-square&color=ec4899)
 ![Stars](https://img.shields.io/github/stars/mard69?label=Stars&style=flat-square&color=f59e0b)
-![Repos](https://img.shields.io/github/repositories/mard69?label=Repositories&style=flat-square&color=06b6d4)
 ![Location](https://img.shields.io/badge/📍_Bengaluru,_India-6366f1?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-AI_%26_ML-8b5cf6?style=flat-square)
 
@@ -31,7 +30,7 @@
 I build things across the stack — **AI agents, web apps, Android mods, networks and games**. I like figuring out how things actually work under the hood, then rebuilding them better, cleaner and more beautifully.
 
 - 🎓 **B.Tech CSE (AI & ML)** — Bengaluru, India · Semester 3
-- 💻 Currently building: **AI agents & multi-agent workflows, SafeNotes, in_mo** and my **Visualisation Platform**
+- 💻 Currently building: **AI agents & multi-agent workflows, SafeNotes, in_mo / Eclipse 2** and my **chatbots**
 - 🌐 Into **Computer Networks, Data Communication** and hands-on Packet Tracer labs
 - 🎮 Also a creator — **Roblox GTA San Andreas map, Minecraft** and game worlds
 - ✨ Design lover — bold, colourful, clean UI. No generic AI-template look.
@@ -76,13 +75,15 @@ I build things across the stack — **AI agents, web apps, Android mods, network
 | Project | What it is | Stack |
 |---|---|---|
 | **[in_mo](https://github.com/mard69/in_mo)** ⭐ | Instagram mod — view-once photos & videos, save with native Save, Apple-style settings UI | Android · Java · LSPatch |
+| **[Eclipse-2](https://github.com/mard69/Eclipse-2)** 🌑 | Privacy, downloads and feed tools for Instagram — Xposed module (Vector, LSPosed, LSPatch) | Android · Java · GPL-3.0 |
 | **[SafeNotes](https://github.com/mard69/Safenotes)** 🔐 | Password-locked online notes website — simple, private, clean | Web · JavaScript |
 | **[san-andreas-roblox-map](https://github.com/mard69/san-andreas-roblox-map)** 🗺️ | GTA San Andreas exterior rebuilt for Roblox — 229 roads, 1,753 buildings, fixed & connected | Roblox · Lua |
+| **[chatbot](https://github.com/mard69/chatbot)** 💬 | Antaricksh's AI — dark glass web chatbot, Express + Google Gemini, live on Vercel + Render | JavaScript · Express · Gemini |
+| **[Antaricks_nemo](https://github.com/mard69/Antaricks_nemo)** 🐠 | AI chatbot powered by NVIDIA Nemotron via NVIDIA's OpenAI-compatible API | JavaScript · Express · NVIDIA |
 | **TeachLens** 🎓 | Hackathon STEM platform — AI lesson player, grounded doubts, quiz grading | AI · Web · Team of 5 |
 | **Ron** 🤖 | Personal Chrome AI assistant — Groq + fallback, tab reading, docs, dictation | Chrome Extension · Groq |
-| **Visualisation Platform** 🧠 | Topic → live 3D model — Wikipedia facts + Gemma model design, 61 built-in models | AI · OpenRouter · Web |
 | **Multi-Branch Enterprise Network** 🌐 | Enterprise network in Packet Tracer — routers, ACLs, branch connectivity, faculty demo | Cisco Packet Tracer |
-| **[DSA](https://github.com/mard69/DSA)** 💡 | LeetCode practice collection to ace coding interviews | C++ |
+| **DSA** 💡 | LeetCode practice collection to ace coding interviews | C++ |
 | **CA3 — AI in Autonomous Vehicles** 🚗 | 12-slide research survey — perception, prediction, planning, sensors & fusion | Research · AI |
 
 > Want the full list? → [All repositories](https://github.com/mard69?tab=repositories)
