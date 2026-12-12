@@ -80,9 +80,6 @@ I build things across the stack — **AI agents, web apps, Android mods, network
 | **[san-andreas-roblox-map](https://github.com/mard69/san-andreas-roblox-map)** 🗺️ | GTA San Andreas exterior rebuilt for Roblox — 229 roads, 1,753 buildings, fixed & connected | Roblox · Lua |
 | **[chatbot](https://github.com/mard69/chatbot)** 💬 | Antaricksh's AI — dark glass web chatbot, Express + Google Gemini, live on Vercel + Render | JavaScript · Express · Gemini |
 | **[Antaricks_nemo](https://github.com/mard69/Antaricks_nemo)** 🐠 | AI chatbot powered by NVIDIA Nemotron via NVIDIA's OpenAI-compatible API | JavaScript · Express · NVIDIA |
-| **[repo-doctor](https://github.com/mard69/repo-doctor)** 🩺 | Health-checks GitHub repos — dead homepages, broken lockfiles, badge rot, bloat. Zero-dependency Python CLI | Python · GitHub API |
-| **[elemental-sandbox](https://github.com/mard69/elemental-sandbox)** 🧪 | Falling-sand physics in one HTML file — 15 reacting elements, [play it live](https://mard69.github.io/elemental-sandbox/) | JavaScript · Canvas |
-| **[git-galaxy](https://github.com/mard69/git-galaxy)** 🌌 | Turns a repo's commit history into an animated SVG galaxy — every commit a star | Python · SVG · Generative art |
 | **TeachLens** 🎓 | Hackathon STEM platform — AI lesson player, grounded doubts, quiz grading | AI · Web · Team of 5 |
 | **Ron** 🤖 | Personal Chrome AI assistant — Groq + fallback, tab reading, docs, dictation | Chrome Extension · Groq |
 | **Multi-Branch Enterprise Network** 🌐 | Enterprise network in Packet Tracer — routers, ACLs, branch connectivity, faculty demo | Cisco Packet Tracer |
